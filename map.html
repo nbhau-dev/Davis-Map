@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_cdc2a935568cae9d4a49070905537fb9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_cdc2a935568cae9d4a49070905537fb9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_cdc2a935568cae9d4a49070905537fb9 = L.map(
+                "map_cdc2a935568cae9d4a49070905537fb9",
+                {
+                    center: [38.5434, -121.7413],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_aa63e239cb9c1fa5f99dbe6071a65f87 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_aa63e239cb9c1fa5f99dbe6071a65f87.addTo(map_cdc2a935568cae9d4a49070905537fb9);
+        
+    
+            var marker_c0b49484d97640a41a69136d4716511b = L.marker(
+                [38.5434, -121.7413],
+                {
+}
+            ).addTo(map_cdc2a935568cae9d4a49070905537fb9);
+        
+    
+        var popup_70c031c30710a2695ae150fdc4d0657f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ba4d7f20639cc5b91897f461b08a459 = $(`<div id="html_9ba4d7f20639cc5b91897f461b08a459" style="width: 100.0%; height: 100.0%;">Philz Coffee</div>`)[0];
+                popup_70c031c30710a2695ae150fdc4d0657f.setContent(html_9ba4d7f20639cc5b91897f461b08a459);
+            
+        
+
+        marker_c0b49484d97640a41a69136d4716511b.bindPopup(popup_70c031c30710a2695ae150fdc4d0657f)
+        ;
+
+        
+    
+    
+            marker_c0b49484d97640a41a69136d4716511b.bindTooltip(
+                `<div>
+                     Philz Coffee
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_db65c5cb8e0072f7a6e9b6d52f5f0aa0 = L.marker(
+                [38.5439, -121.7388],
+                {
+}
+            ).addTo(map_cdc2a935568cae9d4a49070905537fb9);
+        
+    
+        var popup_ef21334543c9b7dc164cd8c46612480e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_45a5ed4d84c2502f3f2ef65977987cba = $(`<div id="html_45a5ed4d84c2502f3f2ef65977987cba" style="width: 100.0%; height: 100.0%;">Open Rice Kitchen</div>`)[0];
+                popup_ef21334543c9b7dc164cd8c46612480e.setContent(html_45a5ed4d84c2502f3f2ef65977987cba);
+            
+        
+
+        marker_db65c5cb8e0072f7a6e9b6d52f5f0aa0.bindPopup(popup_ef21334543c9b7dc164cd8c46612480e)
+        ;
+
+        
+    
+    
+            marker_db65c5cb8e0072f7a6e9b6d52f5f0aa0.bindTooltip(
+                `<div>
+                     Open Rice Kitchen
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_547c5d2cea021c18296687408258779c = L.marker(
+                [38.5431, -121.7406],
+                {
+}
+            ).addTo(map_cdc2a935568cae9d4a49070905537fb9);
+        
+    
+        var popup_c305af844f2a66628e0a6596c2b2c6cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6443f419169e6958db2426e65f6ab1c1 = $(`<div id="html_6443f419169e6958db2426e65f6ab1c1" style="width: 100.0%; height: 100.0%;">Open Rice Kitchen</div>`)[0];
+                popup_c305af844f2a66628e0a6596c2b2c6cc.setContent(html_6443f419169e6958db2426e65f6ab1c1);
+            
+        
+
+        marker_547c5d2cea021c18296687408258779c.bindPopup(popup_c305af844f2a66628e0a6596c2b2c6cc)
+        ;
+
+        
+    
+    
+            marker_547c5d2cea021c18296687408258779c.bindTooltip(
+                `<div>
+                     Open Rice Kitchen
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
